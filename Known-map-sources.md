@@ -48,7 +48,7 @@ The USGS provides an [official procedure](https://www2.usgs.gov/faq/categories/9
 
 ## <a name="#TOC-OpenStreetMap"></a>OpenStreetMap
 
-See https://github.com/osmdroid/osmdroid/blob/44408833ca2c16c5cf35b8681e9fa02ef3099263/OSMMapTilePackager/readme.md
+See https://github.com/osmdroid/osmdroid/blob/44408833ca2c16c5cf35b8681e9fa02ef3099263/OSMMapTilePackager/readme.md <p>
 Example of usage for osmdroid-packager-5.2-jar-with-dependencies.jar :
 
 ```
