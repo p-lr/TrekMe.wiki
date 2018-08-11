@@ -38,4 +38,14 @@ Notez bien quelque part le user et mot de passe que vous venez de choisir. Sans 
 
 Enfin, cliquer sur "Ajouter au panier".
 
+## Validation de la commande
+
+Vous arrivez sur une page qui ressemble à une étape de paiement. Mais rassurez-vous, votre numéro de CB ne sera pas demandé, et don rien ne sera débité.
+
 ![8](https://user-images.githubusercontent.com/15638794/43994595-ed9f1090-9d9f-11e8-9604-399761dadd0a.png)
+
+Validez et cliquez sur "Poursuivre la commande".
+Enfin, accepter les condition générales de vente et valider la commande.
+
+Vous recevrez un mail sous 24h vous confirmant la "livraison" de votre clé d'API. Il vous faudra alors vous connecter à votre espace (email + mot de passe).
+Une fois connecté dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche. 
