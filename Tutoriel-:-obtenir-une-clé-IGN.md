@@ -20,3 +20,22 @@ Validez la création de votre espace.
 
 Une fois dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche.
 ![3](https://user-images.githubusercontent.com/15638794/43994539-01809b3e-9d9f-11e8-9ec7-c7cb15ae8a72.png)
+
+Vous arrivez sur une nouvelle page, où il faut maintenant cliquer sur "Commander une clé de géoservice" dans l'un des encadrés à droite.
+![4](https://user-images.githubusercontent.com/15638794/43994563-4a9d361a-9d9f-11e8-981f-836bc82bc3aa.png)
+
+Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne sont pas les même identifiants que l'espace IGN que vous venez de créer. Il s'agit des identifiants associés à la clé IGN que vous recevrez. Oui, la clé est associée à un user + mot de passe.
+
+![5](https://user-images.githubusercontent.com/15638794/43994582-b158f4c0-9d9f-11e8-8667-d63229621c87.png)
+1. Choisir un nom pour ce "contrat". C'est au choix. Par ex : rando
+2. Choix du géoservice : N°1 (gratuit)
+   Quantité d'usage : moins de 2 000 000
+3. Mode d'accès. Type de sécurisation : identifiant + mot de passe
+4. Choix des ressources
+   Laisser les valeurs par défaut.
+
+Notez bien quelque part le user et mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable.
+
+Enfin, cliquer sur "Ajouter au panier".
+
+![8](https://user-images.githubusercontent.com/15638794/43994595-ed9f1090-9d9f-11e8-9604-399761dadd0a.png)
