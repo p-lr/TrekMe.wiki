@@ -1,15 +1,15 @@
 Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée aussi clé d'API IGN). Ceci va vous permettre, dans TrekAdvisor, de visionner les cartes IGN et télécharger une région de votre choix pour votre future rando.
 
-L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. Le tout est gratuit.
+L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. Le tout est gratuit. A renouveler une fois par an car la clé n'est valide que 12 mois.
 
 ## Rendez-vous [sur le portail professionnel de l'IGN](http://professionnels.ign.fr)
 
-  ![0](https://user-images.githubusercontent.com/15638794/43994412-aca97768-9d9c-11e8-84ca-1f01032065b5.png)
+![0](https://user-images.githubusercontent.com/15638794/43994412-aca97768-9d9c-11e8-84ca-1f01032065b5.png)
   Cliquer sur "S'inscrire"
 
 ## Type de profil : choisir Particulier
 
-  ![1](https://user-images.githubusercontent.com/15638794/43994478-c525a61c-9d9d-11e8-8005-df9984b3bbef.png)
+![1](https://user-images.githubusercontent.com/15638794/43994478-c525a61c-9d9d-11e8-8005-df9984b3bbef.png)
 
 ## Informations personnelles
 
@@ -28,6 +28,7 @@ Vous arrivez sur une nouvelle page, où il faut maintenant cliquer sur "Commande
 Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne sont pas les même identifiants que l'espace IGN que vous venez de créer. Il s'agit des identifiants associés à la clé IGN que vous recevrez. Oui, la clé est associée à un user + mot de passe.
 
 ![5](https://user-images.githubusercontent.com/15638794/43994582-b158f4c0-9d9f-11e8-8667-d63229621c87.png)
+
 1. Choisir un nom pour ce "contrat". C'est au choix. Par ex : rando
 2. Choix du géoservice : N°1 (gratuit)
    Quantité d'usage : moins de 2 000 000
@@ -35,21 +36,23 @@ Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne son
 4. Choix des ressources
    Laisser les valeurs par défaut.
 
-Notez bien quelque part le user et mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable.
+Notez bien quelque part le user et le mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable.
 
 Enfin, cliquer sur "Ajouter au panier".
 
 ## Validation de la commande
 
-Vous arrivez sur une page qui ressemble à une étape de paiement. Mais rassurez-vous, votre numéro de CB ne sera pas demandé, et don rien ne sera débité.
+Vous arrivez sur ce qui ressemble à une étape de paiement. Mais rassurez-vous, votre numéro de CB ne sera pas demandé, et donc rien ne sera débité.
 
 ![8](https://user-images.githubusercontent.com/15638794/43994595-ed9f1090-9d9f-11e8-9604-399761dadd0a.png)
 
 Validez et cliquez sur "Poursuivre la commande".
-Enfin, accepter les condition générales de vente et valider la commande.
+Enfin, accepter les conditions générales de vente et valider la commande.
+
+## Récupération de la clé
 
 Vous recevrez un mail sous 24h vous confirmant la "livraison" de votre clé d'API. Il vous faudra alors vous connecter à votre espace (email + mot de passe).
-Une fois connecté dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche. 
+Une fois connecté, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche. 
 
 Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 ![10](https://user-images.githubusercontent.com/15638794/43994748-6655b956-9da2-11e8-80a6-ea7679410a3e.png)
