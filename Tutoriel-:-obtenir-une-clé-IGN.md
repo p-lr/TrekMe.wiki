@@ -51,4 +51,5 @@ Enfin, accepter les condition générales de vente et valider la commande.
 Vous recevrez un mail sous 24h vous confirmant la "livraison" de votre clé d'API. Il vous faudra alors vous connecter à votre espace (email + mot de passe).
 Une fois connecté dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche. 
 
+Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 ![10](https://user-images.githubusercontent.com/15638794/43994748-6655b956-9da2-11e8-80a6-ea7679410a3e.png)
