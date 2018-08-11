@@ -19,6 +19,7 @@ Validez la création de votre espace.
 ## Commande d'une clé
 
 Une fois dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche.
+
 ![3](https://user-images.githubusercontent.com/15638794/43994539-01809b3e-9d9f-11e8-9ec7-c7cb15ae8a72.png)
 
 Vous arrivez sur une nouvelle page, où il faut maintenant cliquer sur "Commander une clé de géoservice" dans l'un des encadrés à droite.
@@ -49,3 +50,5 @@ Enfin, accepter les condition générales de vente et valider la commande.
 
 Vous recevrez un mail sous 24h vous confirmant la "livraison" de votre clé d'API. Il vous faudra alors vous connecter à votre espace (email + mot de passe).
 Une fois connecté dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche. 
+
+![10](https://user-images.githubusercontent.com/15638794/43994748-6655b956-9da2-11e8-80a6-ea7679410a3e.png)
