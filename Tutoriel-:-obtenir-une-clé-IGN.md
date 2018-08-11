@@ -23,6 +23,7 @@ Une fois dans votre espace, cliquez sur "Récupérer mes clés d'accès aux serv
 ![3](https://user-images.githubusercontent.com/15638794/43994539-01809b3e-9d9f-11e8-9ec7-c7cb15ae8a72.png)
 
 Vous arrivez sur une nouvelle page, où il faut maintenant cliquer sur "Commander une clé de géoservice" dans l'un des encadrés à droite.
+
 ![4](https://user-images.githubusercontent.com/15638794/43994563-4a9d361a-9d9f-11e8-981f-836bc82bc3aa.png)
 
 Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne sont pas les même identifiants que l'espace IGN que vous venez de créer. Il s'agit des identifiants associés à la clé IGN que vous recevrez. Oui, la clé est associée à un user + mot de passe.
