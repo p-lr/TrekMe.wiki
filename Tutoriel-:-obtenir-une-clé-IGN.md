@@ -10,3 +10,13 @@ L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique :
 ## Type de profil : choisir Particulier
 
   ![1](https://user-images.githubusercontent.com/15638794/43994478-c525a61c-9d9d-11e8-8005-df9984b3bbef.png)
+
+## Informations personnelles
+
+Il faut dans cette étape renseigner notamment une adresse email valide. Vous aurez besoin plus tard de votre adresse mail + mot de passe pour vous connecter à votre espace et récupérer votre clé d'API.
+Validez la création de votre espace.
+
+## Commande d'une clé
+
+Une fois dans votre espace, cliquez sur "Récupérer mes clés d'accès aux services en ligne" dans le menu à gauche.
+![3](https://user-images.githubusercontent.com/15638794/43994539-01809b3e-9d9f-11e8-9ec7-c7cb15ae8a72.png)
