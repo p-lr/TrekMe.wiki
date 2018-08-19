@@ -34,8 +34,9 @@ Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne son
 2. Choix du géoservice : N°1 (gratuit)
    Quantité d'usage : moins de 2 000 000
 3. Mode d'accès. Type de sécurisation : identifiant + mot de passe
-4. Choix des ressources
-   Laisser les valeurs par défaut.
+4. Choix des ressources.
+
+   Ne rien modifier (laisser "Ressources essentielles").
 
 Notez bien quelque part le user et le mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable.
 
