@@ -2,6 +2,8 @@ Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée au
 
 L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. Le tout est gratuit. A renouveler une fois par an car la clé n'est valide que 12 mois.
 
+**Il est fortement recommandé de faire cette inscription sur votre écran d'ordinateur, avec le tutoriel sur votre téléphone ou dans un autre onglet.**
+
 ## Rendez-vous [sur le portail professionnel de l'IGN](http://professionnels.ign.fr)
 
 ![0](https://user-images.githubusercontent.com/15638794/43994412-aca97768-9d9c-11e8-84ca-1f01032065b5.png)
@@ -33,7 +35,7 @@ Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne son
 1. Choisir un nom pour ce "contrat". C'est au choix. Par ex : rando
 2. Choix du géoservice : N°1 (gratuit)
    Quantité d'usage : moins de 2 000 000
-3. Mode d'accès. Type de sécurisation : identifiant + mot de passe
+3. Mode d'accès. Type de sécurisation : identifiant + mot de passe. Le premier champ est l'identifiant, le second est le mot de passe.
 4. Choix des ressources.
 
    Ne rien modifier (laisser "Ressources essentielles").
@@ -58,3 +60,9 @@ Une fois connecté, cliquez sur "Récupérer mes clés d'accès aux services en 
 
 Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 ![10](https://user-images.githubusercontent.com/15638794/43994748-6655b956-9da2-11e8-80a6-ea7679410a3e.png)
+
+## Entrez vos identifiants dans TrekAdvisor
+
+Il ne vous reste plus qu'à revenir dans TrekAvisor, dans le menu de création de cartes (source IGN), et rentrer vos identifiants + clé IGN.
+
+Vous êtes parti pour un an ! Renouveler l'opération sera gratuite.
