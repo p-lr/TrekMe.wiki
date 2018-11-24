@@ -35,12 +35,12 @@ Vous arrivez sur la page où on configure ses identifiants. Attention, ce ne son
 1. Choisir un nom pour ce "contrat". C'est au choix. Par ex : rando
 2. Choix du géoservice : N°1 (gratuit)
    Quantité d'usage : moins de 2 000 000
-3. Mode d'accès. Type de sécurisation : identifiant + mot de passe. Le premier champ est l'identifiant, le second est le mot de passe.
+3. Mode d'accès. Type de sécurisation : identifiant + mot de passe. Le premier champ est l'identifiant, le second est le mot de passe. Il est fortement recommandé, pour l'identifiant, de n'utiliser que des lettres minuscules (pas de chiffres, lettres majuscules, caractères spéciaux). Pour le mot de passe, éviter uniquement les caractères spéciaux.
 4. Choix des ressources.
 
    Ne rien modifier (laisser "Ressources essentielles").
 
-Notez bien quelque part le user et le mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable.
+Notez bien quelque part le user et le mot de passe que vous venez de choisir. Sans eux, la clé d'API sera inutilisable. Faites très attention à ne pas vous fier à ce que vous voyez dans les deux champs que vous avez renseigné : une lettre "g" tronquée peut apparaître comme un "q". Donc si vous avez utilisé un générateur de code, fiez-vous plutôt à lui.
 
 Enfin, cliquer sur "Ajouter au panier".
 
@@ -64,5 +64,6 @@ Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 ## Entrez vos identifiants dans TrekAdvisor
 
 Il ne vous reste plus qu'à revenir dans TrekAvisor, dans le menu de création de cartes (source IGN), et rentrer vos identifiants + clé IGN.
+Pour cela, il est très fortement recommandé de procéder par copier-coller de la clé d'Api, donc vous devez vous connecter à votre espace IGN depuis votre téléphone. Ceci permet d'éviter des erreurs très difficiles à repérer (et d'avoir l'impression que malgré toutes vos tentatives, vos identifiants ne fonctionnent pas). 
 
 Vous êtes parti pour un an ! Renouveler l'opération sera gratuite.
