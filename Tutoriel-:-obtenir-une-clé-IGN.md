@@ -1,6 +1,8 @@
-Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée aussi clé d'API IGN). Ceci va vous permettre, dans TrekAdvisor, de visionner les cartes IGN et télécharger une région de votre choix pour votre future rando.
+Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée aussi clé d'API IGN). Ceci va vous permettre, dans TrekMe, de visionner les cartes IGN et télécharger une région de votre choix pour votre future rando.
 
-L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. Le tout est gratuit. A renouveler une fois par an car la clé n'est valide que 12 mois.
+**Attention**
+L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. L'inscription est gratuite, et à renouveler une fois par an car la clé n'est valide que 12 mois.
+Cependant, l'IGN impose que toute personne stockant ses cartes pour un usage hors connexion doit s'acquitter d'une ["license d'exploitation grand public numérique"](http://professionnels.ign.fr/doc/bareme_LCO_2019.pdf). Cette license coûte 6€ par an et TrekMe vous invitera à la régler quand vous voudrez créer votre première carte IGN. Si au bout d'un an vous ne renouvelez pas votre license, vous ne pourrez plus utiliser votre clé d'API pour télécharger des cartes.
 
 **Il est fortement recommandé de faire cette inscription sur votre écran d'ordinateur, avec le tutoriel sur votre téléphone ou dans un autre onglet.**
 
@@ -66,4 +68,4 @@ Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 Il ne vous reste plus qu'à revenir dans TrekAvisor, dans le menu de création de cartes (source IGN), et rentrer vos identifiants + clé IGN.
 Pour cela, il est très fortement recommandé de procéder par copier-coller de la clé d'Api, donc vous devez vous connecter à votre espace IGN depuis votre téléphone. Ceci permet d'éviter des erreurs très difficiles à repérer (et d'avoir l'impression que malgré toutes vos tentatives, vos identifiants ne fonctionnent pas). 
 
-Vous êtes parti pour un an ! Renouveler l'opération sera gratuite.
+Vous êtes parti pour un an ! Renouveler l'opération sera gratuit, mais pour utiliser votre nouvelle clé vous devrez à nouveau payer 6€ à l'IGN (dans TrekMe).
