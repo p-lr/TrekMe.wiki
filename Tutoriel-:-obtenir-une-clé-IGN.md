@@ -1,9 +1,8 @@
 Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée aussi clé d'API IGN). Ceci va vous permettre, dans TrekMe, de visionner les cartes IGN et télécharger une région de votre choix pour votre future rando.
 
 **Attention**
-* L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. L'inscription est gratuite, et à renouveler une fois par an car la clé n'est valide que 12 mois.
-Cependant, l'IGN impose que toute personne stockant ses cartes pour un usage hors connexion doit s'acquitter d'une ["license d'exploitation grand public numérique"](http://professionnels.ign.fr/doc/bareme_LCO_2019.pdf). Cette license coûte 6€ par an et TrekMe vous invitera à la régler quand vous voudrez créer votre première carte IGN. Si au bout d'un an vous ne renouvelez pas votre license, vous ne pourrez plus utiliser votre clé d'API pour télécharger des cartes.
-* Votre clé d'API obtenue gratuitement vous donne accès à un volume annuel conséquent et largement suffisant pour un usage normal. Mais il est important de savoir que vous devez faire attention à ne pas dépasser le seuil de gratuité.
+* L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. L'inscription est gratuite, et à renouveler une fois par an car la clé n'est valide que 12 mois. Cependant, l'IGN impose que pour toute personne stockant ses cartes pour un usage hors connexion TrekMe doit souscrire avec l’IGN une "license d'exploitation grand public numérique". Cette license coûte 6€ par an à TrekMe et TrekMe vous invitera à la régler quand vous voudrez créer votre première carte IGN. Si au bout d'un an vous ne renouvelez pas votre license, vous ne pourrez plus utiliser votre clé d'API pour télécharger des cartes.
+* Votre clé d'API obtenue gratuitement vous donne accès à un volume annuel conséquent et largement suffisant pour un usage normal en mode consultation en ligne. Mais il est important de savoir que vous devez faire attention à ne pas dépasser le seuil de gratuité.
 
 **Il est fortement recommandé de faire cette inscription sur votre écran d'ordinateur, avec le tutoriel sur votre téléphone ou dans un autre onglet.**
 
