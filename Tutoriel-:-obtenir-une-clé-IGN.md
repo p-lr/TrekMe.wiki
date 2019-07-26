@@ -63,7 +63,7 @@ Une fois connecté, cliquez sur "Récupérer mes clés d'accès aux services en 
 Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 ![10](https://user-images.githubusercontent.com/15638794/43994748-6655b956-9da2-11e8-80a6-ea7679410a3e.png)
 
-## Entrez vos identifiants dans TrekAdvisor
+## Entrez vos identifiants dans TrekMe
 
 Il ne vous reste plus qu'à revenir dans TrekMe, dans le menu de création de cartes (source IGN), et rentrer vos identifiants + clé IGN.
 Pour cela, il est très fortement recommandé de procéder par copier-coller de la clé d'Api, donc vous devez vous connecter à votre espace IGN depuis votre téléphone. Ceci permet d'éviter des erreurs très difficiles à repérer (et d'avoir l'impression que malgré toutes vos tentatives, vos identifiants ne fonctionnent pas). 
