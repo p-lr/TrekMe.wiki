@@ -68,4 +68,4 @@ Voici ce que j'ai dans mon espace (j'ai effacé ma clé):
 Il ne vous reste plus qu'à revenir dans TrekMe, dans le menu de création de cartes (source IGN), et rentrer vos identifiants + clé IGN.
 Pour cela, il est très fortement recommandé de procéder par copier-coller de la clé d'Api, donc vous devez vous connecter à votre espace IGN depuis votre téléphone. Ceci permet d'éviter des erreurs très difficiles à repérer (et d'avoir l'impression que malgré toutes vos tentatives, vos identifiants ne fonctionnent pas). 
 
-Vous êtes parti pour un an ! Renouveler l'opération sera gratuit, mais pour utiliser votre nouvelle clé vous devrez à nouveau payer 6€ à l'IGN (dans TrekMe).
+Vous êtes parti pour un an ! Renouveler l'opération sera gratuit, mais pour utiliser votre nouvelle clé vous devrez à nouveau payer 8€ à l'IGN (dans TrekMe).
