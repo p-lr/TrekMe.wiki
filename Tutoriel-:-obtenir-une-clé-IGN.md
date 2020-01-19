@@ -6,6 +6,14 @@ Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée au
 
 **Il est fortement recommandé de faire cette inscription sur votre écran d'ordinateur, avec le tutoriel sur votre téléphone ou dans un autre onglet.**
 
+
+***
+L'IGN procède en ce moment à une migration de leur infrastructure. Ils indiquent dans ce [communiqué](https://geoservices.ign.fr/blog/2019/01/11/Bascule-FAQ.html) qu'en ce qui concerne l'espace professionnel, des soucis techniques sont à l'origine d'une interruption de l'accès et de la modification de contrats Géoservices jusqu'au 4 Février 2020.
+Les contrats en cours sont prolongés jusqu'au 28 Février. 
+**Vous ne pouvez donc pas suivre ce tutoriel pour le moment ; il faut attendre le 4 Février 2020.** 
+Veuillez m'excuser pour ce désagrément, indépendant de ma volonté.
+***
+
 ## Rendez-vous [sur le portail professionnel de l'IGN](http://professionnels.ign.fr)
 
 ![0](https://user-images.githubusercontent.com/15638794/43994412-aca97768-9d9c-11e8-84ca-1f01032065b5.png)
