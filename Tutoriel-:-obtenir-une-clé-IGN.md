@@ -1,16 +1,5 @@
-Ce tutoriel vous montre comment récupérer une clé de service IGN (appelée aussi clé d'API IGN). Ceci va vous permettre, dans TrekMe, de visionner les cartes IGN et télécharger une région de votre choix pour votre future rando.
 
-**Attention**
-* L'IGN requiert une inscription pour fournir une clé d'API. C'est du classique : nom, email, user + mot de passe. L'inscription est gratuite, et à renouveler une fois par an car la clé n'est valide que 12 mois. Cependant, l'IGN impose que pour toute personne stockant ses cartes pour un usage hors connexion TrekMe doit souscrire avec l’IGN une "license d'exploitation grand public numérique". Cette license coûte environ 8€ par an à TrekMe et vous serez invité à l'acheter quand vous voudrez créer votre première carte IGN. Si au bout d'un an vous ne renouvelez pas votre license, vous ne pourrez plus utiliser votre clé d'API pour télécharger des cartes.
-* Votre clé d'API obtenue gratuitement vous donne accès à un volume annuel conséquent et largement suffisant pour un usage normal en mode consultation en ligne. Mais il est important de savoir que vous devez faire attention à ne pas dépasser le seuil de gratuité.
-
-**Il est fortement recommandé de faire cette inscription sur votre écran d'ordinateur, avec le tutoriel sur votre téléphone ou dans un autre onglet.**
-
-
-***
-L'IGN procède en ce moment à une migration de leur infrastructure. Ils indiquent dans ce [communiqué](https://geoservices.ign.fr/documentation/diffusion/formulaire-de-commande-geoservices.html) que dans l'attente du lancement du nouveau site geoservices.ign.fr, la commande de clé se fait par un formulaire en ligne.
-Ce tutoriel vous indique donc comment remplir ce formulaire.
-***
+**TrekMe ne nécessite plus de récupérer une clé IGN pour fonctionner. Ce tutoriel est donc obsolete.**
 
 ## Rendez-vous [sur la page du formulaire](https://www.sphinxonline.com/SurveyServer/s/etudesmk/Geoservices/questionnaire.htm)
 
