@@ -17,7 +17,7 @@ Tout d'abord, faites en sorte d'avoir un accès à internet stable (Wifi ou rés
 4. Copiez-coller le code et valider
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/15638794/89716428-30d42300-d9ad-11ea-8fa9-1dbdcf0d27bf.jpg">
+<img src="https://user-images.githubusercontent.com/15638794/98931086-d97aad00-24dd-11eb-8dc1-2e2027eb8d35.jpg">
 </p>
 
 Une fois validé, vous pouvez lancer TrekMe. Lors de la création d'une carte IGN, le bouton "Télécharger" est maintenant débloqué.
