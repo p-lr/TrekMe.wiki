@@ -5,7 +5,7 @@ Tout d'abord, faites en sorte d'avoir un accès à internet stable (Wifi ou rés
 2. Ouvrez le menu latéral du PlayStore (bouton sur la gauche dans la barre de recherche, encadré en rouge dans l'image ci-dessous).
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/15638794/98930525-109c8e80-24dd-11eb-9f04-a50bc5fd5083.png">
+<img src="https://user-images.githubusercontent.com/15638794/150981176-a9884931-c15c-4898-be5b-d6e097f372a6.png">
 </p>
 
 3. Défiler ce menu vers le bas pour y trouver "Utiliser un code"
