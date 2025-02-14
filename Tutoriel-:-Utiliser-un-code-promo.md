@@ -4,7 +4,7 @@ Tout d'abord, faites en sorte d'avoir un accès à internet stable (Wifi ou rés
 1. Fermez TrekMe et ouvrez l'application PlayStore
 2. Ouvrez l'application Google Play
 3. En haut à droite, appuyez sur l'icône du profil.
-4. Appuyez sur **Paiements et abonnements** puis **Utiliser une e-carte**.
+4. Appuyez sur **Paiements et abonnements** puis **Utiliser un code**.
 5. Saisissez le code
 
 <p align="center">
