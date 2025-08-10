@@ -1,8 +1,8 @@
 Si vous avez en votre possession un code promo, voici comment faire pour l'utiliser.
 Tout d'abord, faites en sorte d'avoir un accès à internet stable (Wifi ou réseau mobile).
 
-1. Fermez TrekMe et ouvrez l'application PlayStore
-2. Ouvrez l'application Google Play
+1. Fermez TrekMe
+2. Ouvrez l'application Google Play store
 3. En haut à droite, appuyez sur l'icône du profil.
 4. Appuyez sur **Paiements et abonnements** puis **Utiliser un code**.
 5. Saisissez le code
